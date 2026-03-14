@@ -1,0 +1,43 @@
+# -------------------
+# Android
+# -------------------
+.gradle/
+local.properties
+.idea/
+*.iml
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# -------------------
+# Kotlin / Java
+# -------------------
+*.class
+*.log
+
+# -------------------
+# Python / FastAPI
+# -------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# -------------------
+# Environment files
+# -------------------
+.env
+.env.*
+
+# -------------------
+# OS files
+# -------------------
+.DS_Store
+Thumbs.db
